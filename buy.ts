@@ -21,10 +21,10 @@ if (!PRIVATE_KEY) {
 // ─────────────────────────────────────────────────────────────
 
 const purchase = {
-  budget: 0.02,                 // Max USDC to spend
-  minQuotientScore: 0.7,        // Quality threshold (0-1)
+  budget: 5,                 // Max USDC to spend
+  minQuotientScore: 0.8,        // Quality threshold (0-1)
   interactionType: "likes",     // "likes" or "recasts"
-  castHash: "0x422e47e89582115ca309d6f10e9752c311eebe95",
+  castHash: "0x88eb91f752eea1aab9a5f2e0a46fc3f3848ff3b6" // Cast to promote
 };
 
 // ─────────────────────────────────────────────────────────────
